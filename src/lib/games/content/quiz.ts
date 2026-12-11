@@ -1,0 +1,48 @@
+export interface QuizQuestion {
+  q: string;
+  options: [string, string, string, string];
+  answer: 0 | 1 | 2 | 3;
+}
+
+export const QUIZ: QuizQuestion[] = [
+  { q: "Which planet is known as the Red Planet?", options: ["Venus", "Mars", "Jupiter", "Mercury"], answer: 1 },
+  { q: "How many legs does a spider have?", options: ["6", "8", "10", "12"], answer: 1 },
+  { q: "What is the largest ocean on Earth?", options: ["Atlantic", "Indian", "Arctic", "Pacific"], answer: 3 },
+  { q: "Which animal is known for changing colour to blend in?", options: ["Chameleon", "Koala", "Otter", "Flamingo"], answer: 0 },
+  { q: "What do bees make?", options: ["Silk", "Wax only", "Honey", "Milk"], answer: 2 },
+  { q: "How many continents are there?", options: ["5", "6", "7", "8"], answer: 2 },
+  { q: "Which instrument has 88 keys?", options: ["Organ", "Piano", "Accordion", "Harp"], answer: 1 },
+  { q: "What is the freezing point of water in Celsius?", options: ["0", "32", "-10", "100"], answer: 0 },
+  { q: "Which fruit has its seeds on the outside?", options: ["Kiwi", "Strawberry", "Mango", "Grape"], answer: 1 },
+  { q: "What colour do you get by mixing blue and yellow?", options: ["Purple", "Orange", "Green", "Brown"], answer: 2 },
+  { q: "Which is the tallest animal?", options: ["Elephant", "Giraffe", "Camel", "Moose"], answer: 1 },
+  { q: "How many minutes are in an hour?", options: ["30", "60", "90", "100"], answer: 1 },
+  { q: "Which gas do plants take in from the air?", options: ["Oxygen", "Nitrogen", "Carbon dioxide", "Helium"], answer: 2 },
+  { q: "What is the capital of Japan?", options: ["Seoul", "Kyoto", "Tokyo", "Osaka"], answer: 2 },
+  { q: "Which shape has three sides?", options: ["Square", "Triangle", "Pentagon", "Circle"], answer: 1 },
+  { q: "Which is the closest star to Earth?", options: ["Sirius", "Polaris", "The Sun", "Vega"], answer: 2 },
+  { q: "What is a baby kangaroo called?", options: ["Kit", "Joey", "Cub", "Pup"], answer: 1 },
+  { q: "How many days are in a leap year?", options: ["364", "365", "366", "367"], answer: 2 },
+  { q: "Which language has the most native speakers?", options: ["English", "Spanish", "Hindi", "Mandarin Chinese"], answer: 3 },
+  { q: "What is the hardest natural substance?", options: ["Gold", "Iron", "Diamond", "Quartz"], answer: 2 },
+  { q: "Which organ pumps blood around the body?", options: ["Lungs", "Liver", "Heart", "Kidneys"], answer: 2 },
+  { q: "What do caterpillars turn into?", options: ["Beetles", "Butterflies or moths", "Bees", "Dragonflies"], answer: 1 },
+  { q: "Which country is famous for maple syrup?", options: ["Canada", "Norway", "Brazil", "Italy"], answer: 0 },
+  { q: "How many strings does a standard guitar have?", options: ["4", "5", "6", "7"], answer: 2 },
+  { q: "What is the main ingredient in guacamole?", options: ["Tomato", "Avocado", "Pea", "Cucumber"], answer: 1 },
+  { q: "Which bird is a symbol of peace?", options: ["Crow", "Dove", "Eagle", "Parrot"], answer: 1 },
+  { q: "Which is the smallest planet in our solar system?", options: ["Mercury", "Mars", "Pluto", "Venus"], answer: 0 },
+  { q: "How many colours are in a rainbow?", options: ["5", "6", "7", "8"], answer: 2 },
+  { q: "What is the largest mammal?", options: ["Elephant", "Blue whale", "Giraffe", "Orca"], answer: 1 },
+  { q: "Which sport uses a shuttlecock?", options: ["Tennis", "Squash", "Badminton", "Cricket"], answer: 2 },
+  { q: "In which direction does the sun rise?", options: ["North", "South", "East", "West"], answer: 2 },
+  { q: "Which metal is liquid at room temperature?", options: ["Mercury", "Lead", "Tin", "Silver"], answer: 0 },
+  { q: "What is the longest river in Africa?", options: ["Congo", "Niger", "Nile", "Zambezi"], answer: 2 },
+  { q: "How many hearts does an octopus have?", options: ["1", "2", "3", "4"], answer: 2 },
+  { q: "Which vitamin do we get from sunlight?", options: ["Vitamin A", "Vitamin C", "Vitamin D", "Vitamin K"], answer: 2 },
+  { q: "Which board game has kings, queens and pawns?", options: ["Checkers", "Chess", "Ludo", "Go"], answer: 1 },
+  { q: "What is H2O more commonly called?", options: ["Salt", "Water", "Hydrogen", "Air"], answer: 1 },
+  { q: "Which is the coldest continent?", options: ["Europe", "Asia", "Antarctica", "North America"], answer: 2 },
+  { q: "What do you call a group of lions?", options: ["Pack", "Herd", "Pride", "Flock"], answer: 2 },
+  { q: "Which planet has the most famous rings?", options: ["Saturn", "Neptune", "Earth", "Mars"], answer: 0 },
+];

@@ -1,0 +1,17 @@
+export const STORY_STARTERS = [
+  "The map was drawn on the back of a pizza box, and it was definitely leading somewhere.",
+  "Nobody expected the goldfish to start talking on a Tuesday.",
+  "We had exactly one hour before the castle doors locked forever.",
+  "The postcard arrived ten years late, and it was addressed to us.",
+  "It started raining glitter the moment we stepped outside.",
+  "The robot at the café refused to serve anyone without a joke.",
+  "Somewhere in the attic, the old radio switched itself on.",
+  "Our road trip had one rule: whoever finds the giant duck picks the music.",
+  "The museum guard winked, and the painting winked back.",
+  "When the lights came back on, everyone at the party had swapped shoes.",
+  "The moon sent us a text: running late, start without me.",
+  "We were the last two people on the night train, or so we thought.",
+  "The recipe ended with: and whatever you do, don't add the purple sauce.",
+  "The lost-and-found box at school had a door at the bottom.",
+  "Grandma's knitting needles were, apparently, magic wands.",
+];

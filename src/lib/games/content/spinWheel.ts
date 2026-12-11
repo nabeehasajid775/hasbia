@@ -1,0 +1,66 @@
+export type WheelDeck = "challenges" | "date_ideas" | "hangout_ideas" | "truths";
+
+export const WHEEL_DECKS: Record<WheelDeck, { label: string; items: string[] }> = {
+  challenges: {
+    label: "Silly challenges",
+    items: [
+      "Do your best impression of someone here",
+      "Talk in an accent for the next 3 minutes",
+      "Show the last photo in your camera roll",
+      "Sing the chorus of the last song you played",
+      "Do 10 jumping jacks on camera",
+      "Draw a portrait of the person to your left in 30 seconds",
+      "Tell a joke. If nobody laughs, tell another",
+      "Speak only in questions until your next turn",
+      "Do a dramatic reading of your last text message",
+      "Strike a pose and hold it for 20 seconds",
+      "Name 5 things you can see that are blue",
+      "Invent a secret handshake with someone here",
+    ],
+  },
+  date_ideas: {
+    label: "Date ideas",
+    items: [
+      "Cook the same recipe together on video",
+      "Watch a movie in sync and react in the chat",
+      "Take a photobooth strip in matching outfits",
+      "Make a playlist for each other",
+      "Plan a dream trip in 20 minutes",
+      "Write each other a letter that opens next month",
+      "Play 20 questions about your future",
+      "Recreate your first date",
+      "Have a candle-lit dinner at home",
+      "Go for a sunset walk and call each other",
+    ],
+  },
+  hangout_ideas: {
+    label: "Hangout ideas",
+    items: [
+      "Board game night",
+      "Thrift shop challenge with a small budget",
+      "Picnic in the park",
+      "Make pizza from scratch",
+      "Karaoke night",
+      "Movie marathon with a theme",
+      "Go to a museum or gallery",
+      "Bake-off: everyone makes one dessert",
+      "Sunrise breakfast",
+      "Craft night: make something to keep",
+    ],
+  },
+  truths: {
+    label: "Truths",
+    items: [
+      "What's a small thing that always makes your day?",
+      "What's your most-played song this month?",
+      "What's a memory with this group you replay a lot?",
+      "What's something you've never told anyone here?",
+      "What's your comfort food?",
+      "What would your perfect Sunday look like?",
+      "What's the best advice you've ever had?",
+      "What are you looking forward to most this year?",
+      "What's a skill you wish you had?",
+      "What's the kindest thing someone here did for you?",
+    ],
+  },
+};
